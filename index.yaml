@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  thapelo:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-04-14T01:27:53.029289257+02:00"
+    description: A Helm chart for Kubernetes
+    digest: a583d7871a68b94b8e5f02e19e0a6cb0c18030d0ed8759d50dac948eac9bb8f1
+    name: thapelo
+    type: application
+    urls:
+    - https://luvuyotafeni.github.io/helm-ch/thapelo-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-04-14T01:27:52.991796963+02:00"
